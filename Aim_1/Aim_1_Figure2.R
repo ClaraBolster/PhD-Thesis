@@ -18,7 +18,7 @@ shape_mapping <- c('OR' = 16, 'HR' = 15, 'RR' = 18) # Filled circle, filled squa
 
 # PLACE OF RESIDENCE ------------------------------------------------------
 #Import data
-place <- read.csv("Place.csv")
+place <- read.csv("data/Place.csv")
 
 # Create a sorting variable
 # 'None' in Strata indicates unstratified, represented by a higher sorting number (appears later)
@@ -68,7 +68,7 @@ ggsave("Place of residence.pdf", plot = a, device = "pdf", width = 9, height = 4
 
 # RACE --------------------------------------------------------------------
 #Import data
-race <- read.csv("Race.csv")
+race <- read.csv("data/Race.csv")
 
 # Create a sorting variable
 # 'None' in Strata indicates unstratified, represented by a higher sorting number (appears later)
@@ -128,7 +128,7 @@ ggsave("Race.pdf", plot = b, device = "pdf", width = 9, height = 16, units = "in
 
 # OCCUPATION --------------------------------------------------------------
 #Import data
-occupation <- read.csv("Occupation.csv")
+occupation <- read.csv("data/Occupation.csv")
 
 # Define breaks for the sample size categories including the exact points of 10k and 100k
 occupation$SsizeCat <- cut(occupation$Ssize,
@@ -164,7 +164,7 @@ ggsave("Occupation.pdf", plot = c, device = "pdf", width = 9, height = 2.5, unit
 
 # GENDER ------------------------------------------------------------------
 #Import data
-gender <- read.csv("Gender.csv")
+gender <- read.csv("data/Gender.csv")
 
 # Create a sorting variable
 # 'None' in Strata indicates unstratified, represented by a higher sorting number (appears later)
@@ -212,7 +212,7 @@ ggsave("Gender.pdf", plot = d, device = "pdf", width = 9, height = 9, units = "i
 
 # EDUCATION ---------------------------------------------------------------
 #Import data
-education <- read.csv("Education.csv")
+education <- read.csv("data/Education.csv")
 
 # Create a sorting variable
 education$SortVar <- ifelse(education$Strata == "None", 1, 2)
@@ -260,7 +260,7 @@ ggsave("Education.pdf", plot = e, device = "pdf", width = 9, height = 7, units =
 
 # SOCIOECONOMIC POSITION --------------------------------------------------
 #Import data
-SEP <- read.csv("SEP.csv")
+SEP <- read.csv("data/SEP.csv")
 
 # Create a sorting variable
 SEP$SortVar <- ifelse(SEP$Strata == "None", 1, 2)
@@ -320,7 +320,7 @@ ggsave("SEP.pdf", plot = f, device = "pdf", width = 9, height = 13, units = "in"
 # SOCIAL RESOURCES --------------------------------------------------------
 
 #Import data
-social <- read.csv("Social.csv")
+social <- read.csv("data/Social.csv")
 
 # Create a sorting variable
 social$SortVar <- ifelse(social$Strata == "None", 1, 2)
@@ -379,7 +379,7 @@ ggsave("Social.pdf", plot = g, device = "pdf", width = 9, height = 16, units = "
 
 # OTHER -------------------------------------------------------------------
 #Import data
-immigrant <- read.csv("Immigrant.csv")
+immigrant <- read.csv("data/Immigrant.csv")
 
 # Create a sorting variable
 immigrant$SortVar <- ifelse(immigrant$Strata == "None", 1, 2)
