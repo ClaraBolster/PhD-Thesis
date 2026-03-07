@@ -1,0 +1,3 @@
+Author,Outcome,Intersectionality,Definition,Comparison,Reference,Type,Estimate,CI.low,CI.high,Pval,Ssize
+Hansen 2014,LTC,No,Occupation,Blue collar worker,White collar worker,OR,1.07,0.88,1.3,,37109
+Wu 2015,AiP,Yes,Social class,Manual (class IIIM-V),Non-manual (class I-IIINM),OR,1.1,0.9,1.36,,2424

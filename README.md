@@ -6,7 +6,7 @@ Department of Epidemiology, Biostatistics, and Occupational Health, McGill Unive
 
 This repository contains the R code for all three aims of my PhD thesis, which examines how gender, educational attainment, visible minority status, and rurality shape disparities in aging in place among community-dwelling older adults in Quebec.
 
-**Aim 1**: Social inequities in aging in place in OECD settings: a systematic review (data visualization only; figures generated from extracted study data, not included)
+**Aim 1**: [Social inequities in aging in place in OECD settings](https://doi.org/10.1093/ageing/afae166): a systematic mixed studies review (data visualization for Figure 2; figures generated from extracted study data)
 
 **Aim 2**: Social disparities in ambulatory care sensitive condition-related emergency department visits and hospitalizations among older adults in Quebec (negative binomial hurdle models)
 

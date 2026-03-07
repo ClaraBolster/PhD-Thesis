@@ -1,0 +1,62 @@
+Author,Outcome,Intersectionality,Definition,Subgroup,Strata,Group,Comparison,Reference,Type,Estimate,CI.low,CI.high,Pval,Psig,Ssize
+Akamigbo 2007,LTC,Yes,Race,A,None,Black,Black,White,HR,1.35,,,<0.001,Yes,6242
+Buys 2013,LTC,Yes,Race (reciprocal),A,None,Black,Black,White,OR,2.38,,,<0.01,Yes,993
+Cagney 2005,LTC,Yes,Race,A,None,Black,Black,White,HR,1.3,,,>0.05,No,2603
+Cai 2009-1,LTC,No,Race,A,None,Black,African American,White,OR,1.56,1.18,2.08,,,5980
+Cai 2009-1,LTC,No,Race,A,None,Hispanic,Hispanic,White,OR,2.5,1.56,4,,,5980
+Cai 2009-1,LTC,No,Race,A,None,Other,Other,White,OR,1.92,0.75,5,,,5980
+Cai 2009-2,LTC,No,Race,A,None,Black,African American,White,HR,1.64,1.27,2.13,,,5980
+Cai 2009-2,LTC,No,Race,A,None,Hispanic,Hispanic,White,HR,2.86,1.79,4.55,,,5980
+Cai 2009-2,LTC,No,Race,A,None,Other,Other,White,HR,1.61,0.8,4.76,,,5980
+Cai 2015,LTC,No,Race/ethnicity,A,None,Black,Black,White,HR,1.25,,,<0.001,Yes,93508
+Chyr 2020,LTC,No,Race,A,None,Black,Black (non-Hispanic),White (non-Hispanic),OR,1.67,1.12,3.33,,,2725
+Gandhi 2018,LTC,No,Race,A,None,Asian,Asian,White,OR,1.3,1.16,1.45,,,84212
+Gandhi 2018,LTC,No,Race,A,None,Other,"Other (Black, American Indian, Alaska Native, Hispanic, Other, unknown)",White,OR,1.49,1.3,1.69,,,84212
+Gonzalez 2020,LTC,Yes,Race/ethnicity,A,None,Black,Non-Hispanic Black,Non-Hispanic White,OR,1.22,,,>0.05,No,8220
+Gonzalez 2020,LTC,Yes,Race/ethnicity,A,None,Hispanic,Hispanic,Non-Hispanic White,OR,1.67,,,<0.05,Yes,8220
+Himes 2000,LTC,No,Race (AHEAD-Recode),A,None,Other,Non-white,White,OR,1.02,0.72,1.43,,,12928
+Jenkins 2001,LTC,No,Race,A,None,Black,Black,White,OR,3.33,,,<0.001,Yes,3180
+Jenkins Morales 2020a,LTC,No,Race/ethnicity,A,None,Other,Person of color,Non-Hispanic white,OR,6.25,,,<0.001,Yes,3403
+Jenkins Morales 2020b,LTC,No,Race,A,None,Black,Black,White,OR,1.96,,,<0.10,No,5212
+Kang 2018,LTC,Yes,Race,A,None,Black,Black,Caucasian,OR,1,0.95,1.06,,,186646
+Kang 2018,LTC,Yes,Race,A,None,Other,Other race,Caucasian,OR,1.16,1.09,1.27,,,186646
+Kersting 2001a,LTC,No,Race,A,None,Black,Black,Non-Black,HR,2.04,1.37,3.03,,,7541
+Kersting 2001a,LTC,No,Ethnicity,A,None,Hispanic,Hispanic,Non-Hispanic,HR,1.27,0.74,2.13,,,7541
+Opoku 2006,LTC,No,Race,A,None,Black,Black,White,OR,2.04,,,>0.10,No,6183
+Opoku 2006,LTC,No,Race,A,None,Other,Other,White,OR,1.52,,,>0.10,No,6183
+Sabia 2008,AiP,No,Race of head is Black,A,None,Black,Yes,No,HR,1.22,0.39,3.87,,,628
+Smith 2008,LTC,No,Race,A,None,Black,African American,Caucasian,RR,0.88,,,,,1466471
+Thomeer 2015,LTC,Yes,Race & Hispanic Ethnicity,A,None,Black,Non-Hispanic Black,Non-Hispanic white,HR,1.43,,,<0.001,Yes,18952
+Thomeer 2015,LTC,Yes,Race & Hispanic Ethnicity,A,None,Hispanic,Hispanic,Non-Hispanic white,HR,1.92,,,<0.001,Yes,18952
+Willink 2016,LTC,No,Race,A,None,Black,Black,White,HR,1.47,1.18,1.85,,,10000
+Willink 2016,LTC,No,Race,A,None,Other,Other,White,HR,1.3,0.88,1.89,,,10000
+Willink 2016,LTC,No,Ethnicity,A,None,Hispanic,Hispanic,Non-Hispanic,HR,1.64,1.22,2.17,,,10000
+Wu 2016,LTC,No,Race (reciprocal),A,None,Black,Black,White,HR,2.78,1.92,4,,,8172
+Wu 2016,LTC,No,Race (reciprocal),A,None,Other,Other,White,HR,1.79,1.05,2.94,,,8172
+Yaffe 2002,LTC,No,Ethnicity,A,None,Black,Black,White,HR,1.67,1.35,2.04,,,3859
+Yaffe 2002,LTC,No,Ethnicity,A,None,Hispanic,Hispanic,White,HR,2.27,1.64,3.23,,,3859
+Aykan 2003,LTC,Yes,Black,E,Women,Black,Black,White,OR,1.54,1.08,2.22,,,6953
+Aykan 2003,LTC,Yes,Black,E,Men,Black,Black,White,OR,1.23,0.73,2.08,,,6953
+Aykan 2003,LTC,Yes,Other non-white race,E,Women,Other,Other non-white race,White,OR,2,1.12,3.57,,,6953
+Aykan 2003,LTC,Yes,Other non-white race,E,Men,Other,Other non-white race,White,OR,2.04,0.63,6.67,,,6953
+Aykan 2003,LTC,Yes,Hispanic,E,Women,Hispanic,Hispanic,White,OR,6.67,2.56,16.67,,,6953
+Aykan 2003,LTC,Yes,Hispanic,E,Men,Hispanic,Hispanic,White,OR,1.45,0.65,3.23,,,6953
+Noel-Miller 2010,LTC,Yes,Race/Ethnicity,E,Men,Hispanic,Hispanic White,Non-Hispanic White,HR,3.03,,,<0.05,Yes,2116
+Noel-Miller 2010,LTC,Yes,Race/Ethnicity,E,Men,Black,Black,Non-Hispanic White,HR,1.67,,,<0.05,Yes,2116
+Noel-Miller 2010,LTC,Yes,Race/Ethnicity,E,Men,Other,Other,Non-Hispanic White,HR,1.79,,,>0.1,No,2116
+Noel-Miller 2010,LTC,Yes,Race/Ethnicity,E,Women,Hispanic,Hispanic White,Non-Hispanic White,HR,2.7,,,<0.05,Yes,2116
+Noel-Miller 2010,LTC,Yes,Race/Ethnicity,E,Women,Black,Black,Non-Hispanic White,HR,1.85,,,<0.05,Yes,2116
+Noel-Miller 2010,LTC,Yes,Race/Ethnicity,E,Women,Other,Other,Non-Hispanic White,HR,2.44,,,<0.1,No,2116
+Thomeer 2016,LTC,Yes,Race/Ethnicity,E,Men,Black,Non-Hispanic Black,Non-Hispanic White,HR,1.14,,,>0.05,No,21564
+Thomeer 2016,LTC,Yes,Race/Ethnicity,E,Men,Hispanic,Hispanic,Non-Hispanic White,HR,1.59,,,<0.01,Yes,21564
+Thomeer 2016,LTC,Yes,Race/Ethnicity,E,Men,Other,"Other (American Indian, Alaskan Native, Asian, Pacific Islander)",Non-Hispanic White,HR,1.89,,,<0.05,Yes,21564
+Thomeer 2016,LTC,Yes,Race/Ethnicity,E,Women,Black,Non-Hispanic Black,Non-Hispanic White,HR,1.56,,,<0.001,Yes,21564
+Thomeer 2016,LTC,Yes,Race/Ethnicity,E,Women,Hispanic,Hispanic,Non-Hispanic White,HR,2.22,,,<0.001,Yes,21564
+Thomeer 2016,LTC,Yes,Race/Ethnicity,E,Women,Other,"Other (American Indian, Alaskan Native, Asian, Pacific Islander)",Non-Hispanic White,HR,1.43,,,<0.05,Yes,21564
+Buys 2013,LTC,Yes,Race (reciprocal),G,High SEP,Black,Black,White,OR,3.33,,,>0.05,No,993
+Buys 2013,LTC,Yes,Race (reciprocal),G,Mid SEP,Black,Black,White,OR,3.13,,,<0.05,Yes,993
+Buys 2013,LTC,Yes,Race (reciprocal),G,Low SEP,Black,Black,White,OR,1.89,,,>0.05,No,993
+Smith 2008,LTC,No,Race,B,Northeast,Black,African American,Caucasian,RR,0.98,,,,,1466471
+Smith 2008,LTC,No,Race,B,Midwest,Black,African American,Caucasian,RR,0.98,,,,,1466471
+Smith 2008,LTC,No,Race,B,South,Black,African American,Caucasian,RR,0.79,,,,,1466471
+Smith 2008,LTC,No,Race,B,West,Black,African American,Caucasian,RR,0.75,,,,,1466471

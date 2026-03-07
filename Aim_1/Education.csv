@@ -1,0 +1,27 @@
+Author,Outcome,Intersectionality,Definition,Subgroup,Strata,Comparison group,Reference group,Type,Estimate,CI.low,CI.high,Pval,Psig,Ssize
+Berridge 2018,LTC,No,High school,A,None,Beyond high school,Less than high school,OR,0.5,0.24,1.03,,,6459
+Cagney 2005,LTC,Yes,Education (reciprocal),A,None,High school graduate,<= 8th grade,HR,0.69,,,<0.10,No,2603
+Gonzalez 2020,LTC,Yes,Number of years of education,A,None,NA (continuous),NA (continuous),OR,0.95,,,<0.001,Yes,8220
+Hansen 2014,LTC,No,Highest completed education,A,None,Long-cycle higher education,Primary school only,OR,0.86,0.56,1.33,,,37109
+Luppa 2012,LTC,No,Education (CASMIN educational classification),A,None,Middle,Low,HR,0.57,0.33,1.01,,,254
+Nihtila 2008,LTC,Yes,Education,A,None,Tertiary / intermediate,Basic education or less,HR,0.93,0.89,0.99,,,140902
+Opoku 2006,LTC,No,Education,A,None,Some college or higher,Less than high school ,OR,1.52,,,<0.05,Yes,6183
+Sarma 2009,LTC,No,Education,A,None,Post-secondary grad,Secondary or less,OR,1.1,0.71,1.69,,,2033
+Thomeer 2015,LTC,Yes,Education (reciprocal),A,None,High school education or greater,Less than high school education,HR,0.87,,,<0.01,Yes,18952
+Trottier 2000,LTC,No,Education (reciprocal),A,None,Postsecondary graduation,Primary,OR,2.06,1.35,3.14,,,15074
+Wu 2015,AiP,Yes,Education (reciprocal),A,None,10 or more years of education,9 or fewer years of education,OR,0.92,0.74,1.15,,,2424
+Yu 2020,LTC,No,Educational attainment,A,None,Bachelor's degree and higher,Year 11 and below,HR,0.76,0.59,0.98,,,2659
+Akamigbo 2007,LTC,Yes,Years completed,C,Black,NA (continuous),NA (continuous),HR,0.97,,,0.24,No,6242
+Akamigbo 2007,LTC,Yes,Years completed,C,White,NA (continuous),NA (continuous),HR,0.98,,,0.02,Yes,6242
+Kersting 2001b,LTC,Yes,Education,C,Black,NA (continuous),NA (continuous),HR,1.02,0.92,1.14,,,7541
+Kersting 2001b,LTC,Yes,Education,C,Non-Black,NA (continuous),NA (continuous),HR,0.97,0.94,0.99,,,7541
+Aykan 2003,LTC,Yes,Years of schooling,E,Men,NA (continuous),NA (continuous),OR,0.93,0.89,0.99,,,6953
+Aykan 2003,LTC,Yes,Years of schooling,E,Women,NA (continuous),NA (continuous),OR,0.95,0.92,0.99,,,6953
+Hedinger 2015,LTC,Yes,"Educational level (International Standard Classification of Education, ISCED) - reciprocal",E,Men,Medium,Low,RR,1.17,1.1,1.23,,,35739
+Hedinger 2015,LTC,Yes,"Educational level (International Standard Classification of Education, ISCED) - reciprocal",E,Women,Medium,Low,RR,1.09,1.06,1.13,,,35739
+Noel-Miller 2010,LTC,Yes,Education,E,Men,Some college,Less than high school,HR,0.8,,,>0.1,No,2116
+Noel-Miller 2010,LTC,Yes,Education,E,Women,Some college,Less than high school,HR,1.14,,,>0.1,No,2116
+Thomeer 2016,LTC,Yes,Educational attainment,E,Men,Some college or associate's degree,Less than high school,HR,0.68,,,<0.001,Yes,21564
+Thomeer 2016,LTC,Yes,Educational attainment,E,Women,Some college or associate's degree,Less than high school,HR,0.81,,,<0.01,Yes,21564
+Tomiak 2000,LTC,Yes,Education (quartiles),E,Men,Q3,Q1 (lowest),HR,0.7,,,0.193,No,5153
+Tomiak 2000,LTC,Yes,Education (quartiles),E,Women,Q3,Q1 (lowest),HR,1.35,,,0.177,No,5153

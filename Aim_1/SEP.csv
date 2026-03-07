@@ -1,0 +1,82 @@
+Author,Outcome,Intersectionality,Definition,Group,Subgroup,Strata,Comparison,Reference,Type,Estimate,CI.low,CI.high,Pval,Psig,Ssize
+Buys 2013,LTC,Yes,Poverty (HH income below LICO) (reciprocal),Income,A,None,No,Yes,OR,1.09,,,>0.05,No,993
+Cagney 2005,LTC,Yes,HH income relative to poverty level (reciprocal),Income,A,None,>=200%,100<200%,HR,1.43,,,<0.05,Yes,2603
+Chyr 2020,LTC,No,Income relative to federal poverty level (FPL) (reciprocal),Income,A,None,>200% of FPL,100-200% of FPL,OR,2.13,1.14,3.13,,,2725
+Gonzalez 2020,LTC,Yes,Financial strain (reciprocal),Income,A,None,No,Yes,OR,1.08,,,>0.05,No,8220
+Hansen 2014,LTC,No,HH income,Income,A,None,NA (continuous),NA (continuous),OR,1.08,1.05,1.09,,,37109
+Jenkins Morales 2020a,LTC,No,Income - logged,Income,A,None,NA (continuous),NA (continuous),OR,0.98,,,>0.10,No,3403
+Jenkins Morales 2020b,LTC,No,Annual income quartiles,Income,A,None,"$60,000+","<$15,000",OR,1.15,,,>0.10,No,5212
+Kersting 2001a,LTC,No,Income (reciprocal),Income,A,None,At-2x poverty line,Below poverty line,HR,0.84,0.68,1.05,,,7541
+Nihtila 2008,LTC,Yes,HH income (reciprocal),Income,A,None,Q5 (highest),Q1 (lowest),HR,1.29,1.2,1.38,,,7541
+Richards 2008,AiP,No,LICO status (reciprocal),Income,A,None,No,Yes,OR,2.17,1.72,2.78,,,722
+Sarma 2009,LTC,No,HH income,Income,A,None,"$50,000-$79,999","<$15,000",OR,4,1.85,8.33,,,2033
+Thomeer 2015,LTC,Yes,Income (log transformed),Income,A,None,NA (continuous),NA (continuous),HR,1.05,,,<0.01,Yes,18952
+Willink 2016,LTC,No,Federal poverty level (reciprocal),Income,A,None,400%,<100%,HR,1.15,0.87,1.51,,,10000
+Gonzalez 2020,LTC,Yes,Financial strain (reciprocal),Income,A,Black,No,Yes,OR,0.88,,,>0.05,No,8220
+Gonzalez 2020,LTC,Yes,Financial strain (reciprocal),Income,A,Hispanic,No,Yes,OR,0.56,,,<0.01,Yes,8220
+Himes 2000,LTC,No,Annual household income (AHEAD-Recode),Income,B,United States,NA (continuous),NA (continuous),OR,1,1,1.01,,,10000
+Himes 2000,LTC,No,Annual household income (GSOEP),Income,B,Germany,NA (continuous),NA (continuous),OR,1.02,1,1.04,,,10000
+Akamigbo 2007,LTC,Yes,Income,Income,C,Black,"Income >$10,000","Income <$10,000",HR,2.04,,,0.01,Yes,6242
+Akamigbo 2007,LTC,Yes,Income,Income,C,White,"Income >$10,000","Income <$10,000",HR,0.93,,,0.43,No,6242
+Kersting 2001b,LTC,Yes,Income (reciprocal),Income,C,Black,At-2x poverty line,Below poverty line,HR,0.36,0.13,0.99,,,7541
+Kersting 2001b,LTC,Yes,Income (reciprocal),Income,C,Non-Black,At-2x poverty line,Below poverty line,HR,0.9,0.72,1.14,,,7541
+Aykan 2003,LTC,Yes,Lowest income quintile (reciprocal),Income,E,Women,No,Yes,OR,0.97,0.72,1.29,,,6242
+Aykan 2003,LTC,Yes,Lowest income quintile (reciprocal),Income,E,Men,No,Yes,OR,0.85,0.53,1.37,,,6242
+Martikainen 2009,LTC,Yes,HH income (reciprocal),Income,E,Men,Q1 (highest),Q4 (lowest),HR,1.18,,,<0.05,Yes,280722
+Martikainen 2009,LTC,Yes,HH income (reciprocal),Income,E,Women,Q1 (highest),Q4 (lowest),HR,1.09,,,<0.05,Yes,280722
+Tomiak 2000,LTC,Yes,Income,Income,E,Men,Q4 (highest),Q1 (lowest),HR,1.67,,,0.205,No,5153
+Tomiak 2000,LTC,Yes,Income,Income,E,Women,Q4 (highest),Q1 (lowest),HR,0.76,,,0.491,No,5153
+Buys 2013,LTC,Yes,Poverty (HH income below LICO) (reciprocal),Income,G,High SEP,No,Yes,OR,1.49,,,>0.05,No,993
+Buys 2013,LTC,Yes,Poverty (HH income below LICO) (reciprocal),Income,G,Mid SEP,No,Yes,OR,0.83,,,>0.05,No,993
+Buys 2013,LTC,Yes,Poverty (HH income below LICO) (reciprocal),Income,G,Low SEP,No,Yes,OR,3.23,,,>0.05,No,993
+Van den Bosch 2013,LTC,Yes,Preferential status (in public health insurance - proxy for low income),Income,E,Men,No (at age 65),Yes,OR,1.62,1.07,2.46,,,69562
+Van den Bosch 2013,LTC,Yes,Preferential status (in public health insurance - proxy for low income),Income,E,Women,No (at age 65),Yes,OR,1.04,0.78,1.38,,,69562
+Gonzalez 2020,LTC,Yes,"Wealth (log transformed household, non-housing assets minus debt)",Wealth,A,None,NA (continuous),NA (continuous),OR,1.01,,,>0.05,No,8220
+Thomeer 2015,LTC,Yes,Non-housing wealth (log transformed),Wealth,A,None,NA (continuous),NA (continuous),HR,1,,,>0.05,No,18952
+Aykan 2003,LTC,Yes,Highest wealth quintile,Wealth,E,Women,Yes,No,OR,1.56,1.02,2.38,,,6242
+Aykan 2003,LTC,Yes,Highest wealth quintile,Wealth,E,Men,Yes,No,OR,1.56,0.94,2.56,,,6242
+Noel-Miller 2010,LTC,Yes,Couple's net worth (tertiles - reciprocal),Wealth,E,Men,High,Low,HR,1.11,,,>0.1,No,2116
+Noel-Miller 2010,LTC,Yes,Couple's net worth (tertiles - reciprocal),Wealth,E,Women,High,Low,HR,0.94,,,>0.1,No,2116
+Cai 2009-1,LTC,No,Home owner,Home ownership,A,None,Yes,No,OR,1.28,1.06,1.54,,,93508
+Cai 2009-2,LTC,No,Home owner,Home ownership,A,None,Yes,No,HR,1.19,1.01,1.41,,,93508
+Grundy 2007,LTC,Yes,Housing tenure (reciprocal),Home ownership,A,None,Owner occupier,Tenant (private),OR,1.11,0.93,1.28,,,36647
+Hancock 2002,LTC,No,Home owner,Home ownership,A,None,Yes,No,HR,1.33,1.05,1.67,,,1425
+Jenkins Morales 2020a,LTC,No,Housing tenure & Housing cost burden (reciprocal),Home ownership,A,None,Owners without HCB,Renters without HCB,OR,1.92,,,>0.10,No,3403
+Jenkins Morales 2020b,LTC,No,Housing tenure (reciprocal),Home ownership,A,None,Homeowner,Renter,OR,2.17,,,<0.05,Yes,5212
+Kersting 2001a,LTC,No,Home owner,Home ownership,A,None,Yes,No,HR,1.09,0.91,1.32,,,7541
+McCann 2012,LTC,No,Housing tenure,Home ownership,A,None,Owner,Renting,HR,1.3,1.18,1.43,,,51619
+Thomeer 2015,LTC,Yes,Home owner,Home ownership,A,None,Yes,No,HR,1.45,,,<0.001,Yes,18952
+Willink 2016,LTC,No,Home owner,Home ownership,A,None,Owner-occupier,Renter,HR,1.52,1.3,1.75,,,10000
+Kersting 2001b,LTC,Yes,Home owner,Home ownership,C,Black,Yes,No,HR,1.41,0.53,3.85,,,7541
+Kersting 2001b,LTC,Yes,Home owner,Home ownership,C,Non-Black,Yes,No,HR,1.05,0.87,1.27,,,7541
+Aykan 2003,LTC,Yes,Home ownership,Home ownership,E,Women,Yes,No,OR,1.72,1.3,2.33,,,6242
+Aykan 2003,LTC,Yes,Home ownership,Home ownership,E,Men,Yes,No,OR,0.89,0.59,1.35,,,6242
+Grundy 2007,LTC,Yes,Housing tenure (reciprocal),Home ownership,E,Women,Owner occupier,Tenant (private),OR,1.03,0.86,1.24,,,36647
+Grundy 2007,LTC,Yes,Housing tenure (reciprocal),Home ownership,E,Men,Owner occupier,Tenant (private),OR,1.32,0.94,1.86,,,36647
+Hedinger 2015,LTC,Yes,Home owner,Home ownership,E,Men,Owner-occupier,Tenant,RR,1.49,1.41,1.56,,,35739
+Hedinger 2015,LTC,Yes,Home owner,Home ownership,E,Women,Owner-occupier,Tenant,RR,1.54,1.49,1.59,,,35739
+Martikainen 2009,LTC,Yes,Home owner (reciprocal),Home ownership,E,Men,Yes,No,HR,1.37,,,<0.05,Yes,280722
+Martikainen 2009,LTC,Yes,Home owner (reciprocal),Home ownership,E,Women,Yes,No,HR,1.2,,,<0.05,Yes,280722
+Thomeer 2016,LTC,Yes,Home owner (time-varying),Home ownership,E,Men,Yes,No,HR,1.45,,,<0.001,Yes,21564
+Thomeer 2016,LTC,Yes,Home owner (time-varying),Home ownership,E,Women,Yes,No,HR,1.37,,,<0.001,Yes,21564
+Tomiak 2000,LTC,Yes,Home owner,Home ownership,E,Men,Yes,No,HR,2.33,,,<0.001,Yes,5153
+Tomiak 2000,LTC,Yes,Home owner,Home ownership,E,Women,Yes,No,HR,1.49,,,0.026,Yes,5153
+Berridge 2018,LTC,No,Medicaid,Medicaid,A,None,Yes,No,OR,0.53,0.27,1.08,,,6459
+Cagney 2005,LTC,Yes,Medicaid,Medicaid,A,None,Yes,No,HR,0.96,,,>0.05,No,2603
+Chyr 2020,LTC,No,Medicaid,Medicaid,A,None,Yes,No,OR,0.88,0.55,2.22,,,2725
+Gandhi 2018,LTC,No,Dual eligibility (Medicaid),Medicaid,A,None,Yes,No,OR,0.45,0.41,0.5,,,84212
+Gonzalez 2020,LTC,Yes,Medicaid,Medicaid,A,None,Yes,No,OR,0.58,,,<0.001,Yes,8220
+Jenkins Morales 2020a,LTC,No,Medicaid,Medicaid,A,None,Yes,No,OR,0.63,,,>0.10,No,3403
+Jenkins Morales 2020b,LTC,No,Medicaid,Medicaid,A,None,Yes,No,OR,0.46,,,<0.05,Yes,5212
+Kang 2018,LTC,Yes,Insurance coverage,Medicaid,A,None,Medicaid,Private insurance,OR,0.92,0.79,1.06,,,186646
+Kersting 2001a,LTC,No,Medicaid,Medicaid,A,None,Yes,No,HR,0.96,0.68,1.35,,,7541
+Thomeer 2015,LTC,Yes,Medicaid,Medicaid,A,None,Yes,No,HR,0.75,,,<0.001,Yes,18952
+Willink 2016,LTC,No,Medicare,Medicaid,A,None,Yes,No,HR,1.12,0.85,1.49,,,10000
+Akamigbo 2007,LTC,Yes,Medicaid,Medicaid,C,Black,Yes,No,HR,0.91,,,0.59,No,6242
+Akamigbo 2007,LTC,Yes,Medicaid,Medicaid,C,White,Yes,No,HR,0.9,,,0.36,No,6242
+Kersting 2001b,LTC,Yes,Medicaid,Medicaid,C,Black,Yes,No,HR,1.04,0.34,3.13,,,7541
+Kersting 2001b,LTC,Yes,Medicaid,Medicaid,C,Non-Black,Yes,No,HR,0.93,0.65,1.35,,,7541
+Thomeer 2016,LTC,Yes,Medicaid (time-varying),Medicaid,E,Men,Yes,No,HR,0.69,,,<0.001,Yes,21564
+Thomeer 2016,LTC,Yes,Medicaid (time-varying),Medicaid,E,Women,Yes,No,HR,0.76,,,<0.001,Yes,21564
+Noel-Miller 2010,LTC,Yes,Medicaid,Medicaid,E,Men,Yes,No,HR,0.93,,,>0.1,No,2116
+Noel-Miller 2010,LTC,Yes,Medicaid,Medicaid,E,Women,Yes,No,HR,1.12,,,>0.1,No,2116

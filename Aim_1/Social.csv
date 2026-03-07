@@ -1,0 +1,85 @@
+﻿Author,Outcome,Intersectionality,Definition,Group,Subgroup,Strata,Comparison,Reference,Type,Estimate,CI.low,CI.high,Pval,Psig,Ssize
+Berridge 2018,LTC,No,Marital status,Married,A,None,Married,Not married,OR,2.04,0.76,5.56,,,6459
+Casanova 2021-1,LTC,No,Marital status (reciprocal),Married,A,None,Never married,Married,OR,1.16,0.82,1.65,,,66248
+Casanova 2021-2,LTC,No,Marital status (model using imputation to correct for missing data due to death) (reciprocal),Married,A,None,Never married,Married,OR,1.14,0.9,1.44,,,66248
+Gonzalez 2020,LTC,Yes,Marital status,Married,A,None,Married,Not married,OR,1.25,,,<0.01,Yes,8220
+Grundy 2007,LTC,Yes,Marital status (reciprocal),Married,A,None,Single,Married,OR,5.48,4.46,6.72,,,36647
+Hansen 2014,LTC,No,Marital status,Married,A,None,Married,Unmarried,OR,1.69,1.39,2.04,,,37109
+Kang 2018,LTC,Yes,Married,Married,A,None,Yes,No,OR,1.54,1.49,1.59,,,186646
+Richards 2008,AiP,No,Marital status,Married,A,None,Married,"Widowed, separated, or divorced",OR,1.44,1.11,1.86,,,722
+Sabia 2008,AiP,No,Ever divorced (time-varying),Married,A,None,Yes,No,HR,1.15,0.18,7.3,,,628
+Sarma 2009,LTC,No,Marital status,Married,A,None,Married,Single,OR,3.57,1.89,6.67,,,2033
+Smith 2000,LTC,No,Divorced,Married,A,None,Yes,No,HR,0.85,0.2,3.57,,,500
+Thomeer 2015,LTC,Yes,Marital status (reciprocal),Married,A,None,Never married,Married,HR,1.51,,,<0.001,Yes,18952
+Trottier 2000,LTC,No,Marital status (reciprocal),Married,A,None,Single,Married/Common-law,OR,7.59,4.63,12.45,,,15074
+Willink 2016,LTC,No,Marital status (reciprocal),Married,A,None,Not married,Married,HR,0.91,0.73,1.12,,,10000
+Akamigbo 2007,LTC,Yes,Marital status,Married,C,Black,Married,Unmarried,HR,1.16,,,0.39,No,6242
+Akamigbo 2007,LTC,Yes,Marital status,Married,C,White,Married,Unmarried,HR,1.39,,,<0.001,Yes,6242
+Thomeer 2015,LTC,Yes,Marital status (interaction model) (reciprocal),Married,C,White,Never married,Married,HR,1.71,,,<0.001,Yes,18952
+Thomeer 2015,LTC,Yes,Marital status (interaction model) (reciprocal),Married,C,Black,Never married * Non-Hispanic Black,Married,HR,0.5,,,<0.05,Yes,18952
+Thomeer 2015,LTC,Yes,Marital status (interaction model) (reciprocal),Married,C,Hispanic,Never married * Hispanic,Married,HR,1.06,,,>0.05,No,18952
+Aykan 2003,LTC,Yes,Married,Married,E,Women,Yes,No,OR,1.37,1.01,1.89,,,6953
+Aykan 2003,LTC,Yes,Married,Married,E,Men,Yes,No,OR,2.33,1.64,3.33,,,6953
+Grundy 2007,LTC,Yes,Marital status (reciprocal),Married,E,Women,Single,Married,OR,4.8,3.7,6.18,,,36647
+Grundy 2007,LTC,Yes,Marital status (reciprocal),Married,E,Men,Single,Married,OR,5.55,3.83,8.05,,,36647
+Hedinger 2015,LTC,Yes,Marital status (reciprocal),Married,E,Men,Never married,Married,RR,1.36,1.24,1.48,,,35739
+Hedinger 2015,LTC,Yes,Marital status (reciprocal),Married,E,Women,Never married,Married,RR,1.17,1.1,1.24,,,35739
+Thomeer 2016,LTC,Yes,Union status (time-varying) - >3m model (reciprocal),Married,E,Men,Never married,Continuously married,HR,1.96,,,<0.01,Yes,21564
+Thomeer 2016,LTC,Yes,Union status (time-varying) - >3m model (reciprocal),Married,E,Women,Never married,Continuously married,HR,1.19,,,>0.05,No,21564
+Tomiak 2000,LTC,Yes,Marital status (reciprocal),Married,E,Men,Not married,Married,HR,1.67,,,0.047,Yes,5153
+Tomiak 2000,LTC,Yes,Marital status (reciprocal),Married,E,Women,Not married,Married,HR,1.11,,,0.643,No,5153
+Himes 2000,LTC,No,Married (AHEAD-Recode),Married,B,United States,Yes,No,OR,1.45,1.05,1.96,,,10000
+Himes 2000,LTC,No,Married (GSOEP),Married,B,Germany,Yes,No,OR,1.22,0.53,2.78,,,10000
+Berridge 2018,LTC,No,Lives alone,Living alone,A,None,Yes,No,OR,0.82,0.43,1.54,,,6459
+Buys 2013,LTC,Yes,Living status,Living alone,A,None,Living alone,Living with others,OR,0.41,,,<0.001,Yes,993
+Cagney 2005,LTC,Yes,Living arrangement,Living alone,A,None,Alone,Living with others,HR,0.81,,,>0.05,No,2603
+Cai 2009-1,LTC,No,Living arrangement,Living alone,A,None,Living alone,Living with spouse or partner,OR,0.71,0.58,0.88,,,5980
+Cai 2009-2,LTC,No,Living arrangement,Living alone,A,None,Living alone,Living with spouse or partner,HR,0.6,0.49,0.74,,,5980
+Chyr 2020,LTC,No,Living arrangement,Living alone,A,None,Living alone,Living with spouse,OR,0.58,0.39,1.16,,,2725
+Hancock 2002,LTC,No,Lives alone,Living alone,A,None,Yes,No,HR,0.75,0.59,0.95,,,1425
+Jenkins Morales 2020a,LTC,No,Living arrangement,Living alone,A,None,Lives alone,Lives with others,OR,0.57,,,<0.10,No,3403
+Jenkins Morales 2020b,LTC,No,Living arrangement (reciprocal),Living alone,A,None,Lives alone,Lives with others,OR,0.55,,,<0.05,Yes,3403
+Kersting 2001a,LTC,No,Living arrangement (time-varying) (reciprocal),Living alone,A,None,Alone,Spouse,HR,0.58,0.47,0.72,,,7541
+Grundy 2007,LTC,Yes,Household/family type (reciprocal),Living alone,A,None,Solitary,Other family,OR,0.56,0.47,0.68,,,36647
+McCann 2012,LTC,No,Living arrangement,Living alone,A,None,Lives alone: Widowed,Living with partner,HR,0.68,0.6,0.77,,,51619
+Pimouguet 2016,LTC,Yes,Living alone,Living alone,A,None,Living alone,Living with others,HR,0.61,0.39,0.97,,,2404
+Willink 2016,LTC,No,Lives alone,Living alone,A,None,Yes,No,HR,0.68,0.56,0.82,,,10000
+Wu 2016,LTC,No,Living arrangement (reciprocal),Living alone,A,None,Living alone,Living with relatives,HR,0.77,0.59,1.01,,,8172
+Yaffe 2002,LTC,No,Living status,Living alone,A,None,Alone,Not alone,HR,0.79,0.69,0.9,,,3859
+Yu 2020,LTC,No,Lives alone,Living alone,A,None,Yes,No,HR,0.99,0.86,1.14,,,2659
+Kersting 2001b,LTC,Yes,Living arrangement (time-varying) (reciprocal),Living alone,C,Black,Alone,Spouse,HR,1.26,0.35,4.54,,,7541
+Kersting 2001b,LTC,Yes,Living arrangement (time-varying) (reciprocal),Living alone,C,Non-Black,Alone,Spouse,HR,0.56,0.45,0.7,,,7541
+Martikainen 2009,LTC,Yes,Living arrangement,Living alone,E,Men,Living alone,Living with spouse,HR,0.65,,,<0.05,Yes,280722
+Martikainen 2009,LTC,Yes,Living arrangement,Living alone,E,Women,Living alone,Living with spouse,HR,0.8,,,<0.05,Yes,280722
+McCann 2011,LTC,Yes,Living arrangement,Living alone,E,Men,Lives alone: Widowed,Living with partner,HR,0.69,0.55,0.88,,,51619
+McCann 2011,LTC,Yes,Living arrangement,Living alone,E,Women,Lives alone: Widowed,Living with partner,HR,0.68,0.58,0.79,,,51619
+Grundy 2007,LTC,Yes,Household/family type (reciprocal),Living alone,E,Women,Solitary,Other family,OR,0.56,0.45,0.69,,,36647
+Grundy 2007,LTC,Yes,Household/family type (reciprocal),Living alone,E,Men,Solitary,Other family,OR,0.55,0.38,0.79,,,36647
+Buys 2013,LTC,Yes,Living status,Living alone,G,High SEP,Living alone,Living with others,OR,0.35,,,<0.05,Yes,993
+Buys 2013,LTC,Yes,Living status,Living alone,G,Mid SEP,Living alone,Living with others,OR,0.45,,,<0.05,Yes,993
+Buys 2013,LTC,Yes,Living status,Living alone,G,Low SEP,Living alone,Living with others,OR,0.4,,,<0.05,Yes,993
+Sarma 2009,LTC,No,Household size,Household size,A,None,NA (continuous),NA (continuous),OR,0.39,0.28,0.55,,,2033
+Thomeer 2016,LTC,Yes,Number of people in household (time-varying),Household size,E,Men,NA (continuous),NA (continuous),HR,1.22,,,<0.001,Yes,21564
+Thomeer 2016,LTC,Yes,Number of people in household (time-varying),Household size,E,Women,NA (continuous),NA (continuous),HR,1.28,,,<0.001,Yes,21564
+Tomiak 2000,LTC,Yes,Household size (# people),Household size,E,Men,NA (continuous),NA (continuous),HR,1.28,,,0.14,No,5153
+Tomiak 2000,LTC,Yes,Household size (# people),Household size,E,Women,NA (continuous),NA (continuous),HR,1.06,,,0.55,No,5153
+Himes 2000,LTC,No,Household size (AHEAD-Recode),Household size,B,United States,NA (continuous),NA (continuous),OR,1.03,0.91,1.18,,,10000
+Himes 2000,LTC,No,Household size (GSOEP),Household size,B,Germany,NA (continuous),NA (continuous),OR,1.56,0.87,2.86,,,10000
+Cagney 2005,LTC,Yes,Number of sons,Children,A,None,NA (continuous),NA (continuous),HR,1.26,,,<0.001,Yes,2603
+Jenkins 2001,LTC,No,No children (reciprocal),Children,A,None,No,Yes,OR,0.78,,,>0.05,No,3180
+Thomeer 2015,LTC,Yes,Number of living children,Children,A,None,NA (continuous),NA (continuous),HR,1.03,,,<0.001,Yes,18952
+Akamigbo 2007,LTC,Yes,Children (nonresident) (continuous),Children,C,Black,NA (continuous),NA (continuous),HR,1.09,,,0,Yes,6242
+Akamigbo 2007,LTC,Yes,Children (nonresident) (continuous),Children,C,White,NA (continuous),NA (continuous),HR,1.03,,,0.03,Yes,6242
+Kersting 2001b,LTC,Yes,No children (reciprocal),Children,C,Black,No,Yes,HR,0.96,0.36,2.55,,,7541
+Kersting 2001b,LTC,Yes,No children (reciprocal),Children,C,Non-Black,No,Yes,HR,1.09,0.88,1.35,,,7541
+Aykan 2003,LTC,Yes,Childlessness (reciprocal),Children,E,Women,No,Yes,OR,1.48,1.08,2.04,,,6953
+Aykan 2003,LTC,Yes,Childlessness (reciprocal),Children,E,Men,No,Yes,OR,1,0.61,1.63,,,6953
+Grundy 2007,LTC,Yes,Parity,Children,E,Women,1 or more children,No children,OR,1.35,1.15,1.59,,,36647
+Hedinger 2015,LTC,Yes,Children (reciprocal),Children,E,Men,Yes,No,RR,1.16,1.08,1.24,,,35739
+Hedinger 2015,LTC,Yes,Children (reciprocal),Children,E,Women,Yes,No,RR,1.1,1.05,1.14,,,35739
+Noel-Miller 2010,LTC,Yes,Number of children,Children,E,Men,NA (continuous),NA (continuous),HR,1,,,>0.1,No,4232
+Noel-Miller 2010,LTC,Yes,Number of children,Children,E,Women,NA (continuous),NA (continuous),HR,1.03,,,>0.1,No,4232
+Thomeer 2016,LTC,Yes,Number of living children (time-varying),Children,E,Men,NA (continuous),NA (continuous),HR,1.03,,,>0.05,No,21564
+Thomeer 2016,LTC,Yes,Number of living children (time-varying),Children,E,Women,NA (continuous),NA (continuous),HR,1.04,,,<0.01,Yes,21564
+Himes 2000,LTC,No,Childless (AHEAD-Recode) (reciprocal),Children,B,United States,No,Yes,OR,1.01,0.63,1.62,,,10000
+Himes 2000,LTC,No,Childless (GSOEP) (reciprocal),Children,B,Germany,No,Yes,OR,1.05,0.49,2.26,,,10000

@@ -1,0 +1,42 @@
+Author,Outcome,Intersectionality,Definition,Subgroup,Strata,Comparison,Reference,Type,Estimate,CI.low,CI.high,Pval,Psig,Ssize
+Akamigbo 2007,LTC,Yes,Sex (reciprocal),A,None,Women,Men,HR,0.81,,,<0.001,Yes,6242
+Berridge 2018,LTC,No,Sex,A,None,Female,Male,OR,0.66,0.37,1.19,,,6459
+Buys 2013,LTC,Yes,Gender,A,None,Female,Male,OR,0.88,,,>0.05,No,993
+Cagney 2005,LTC,Yes,Gender (reciprocal),A,None,Female,Male,HR,0.98,,,>0.05,No,2603
+Cai 2009-1,LTC,No,Gender,A,None,Female,Male,OR,1.3,1.05,1.59,,,5980
+Cai 2009-2,LTC,No,Gender,A,None,Female,Male,HR,1.27,1.03,1.54,,,5980
+Cai 2015,LTC,No,Sex,A,None,Female,Male,HR,1.04,,,0.094,No,93508
+Casanova 2021-1,LTC,No,Gender,A,None,Female,Male,OR,0.99,0.88,1.11,,,17347
+Casanova 2021-2,LTC,No,Gender (imputation to correct for missing data due to death),A,None,Female,Male,OR,1.18,1.09,1.27,,,17347
+Chyr 2020,LTC,No,Sex,A,None,Female,Male,OR,1.15,0.78,2.22,,,2725
+Gandhi 2018,LTC,No,Gender,A,None,Female,Male,OR,0.85,0.79,0.93,,,84212
+Gonzalez 2020,LTC,Yes,Gender,A,None,Woman,Man,OR,0.74,,,<0.001,Yes,8220
+Grundy 2007,LTC,Yes,Sex,A,None,Women,Men,OR,0.88,0.79,0.98,,,36647
+Hansen 2014,LTC,No,Gender (reciprocal),A,None,Woman,Man,OR,1.33,1.17,1.51,,,37109
+Jenkins 2001,LTC,No,Sex,A,None,Female,Male,OR,0.88,,,>0.05,No,3180
+Jenkins Morales 2020a,LTC,No,Gender,A,None,Female,Male,OR,1.79,,,<0.10,No,3403
+Jenkins Morales 2020b,LTC,No,Gender,A,None,Female,Male,OR,1.59,,,<0.10,No,5212
+Kang 2018,LTC,Yes,Gender (reciprocal),A,None,Female,Male,OR,0.96,0.92,0.99,,,186646
+Kersting 2001a,LTC,No,Gender,A,None,Female,Male,HR,1.37,1.14,1.67,,,7541
+Luppa 2012,LTC,No,Gender,A,None,Female,Male,HR,1.56,0.83,2.94,,,254
+McCann 2012,LTC,No,Sex,A,None,Women,Men,HR,0.85,0.77,0.94,,,51619
+Opoku 2006,LTC,No,Gender (reciprocal),A,None,Female,Male,OR,1.08,,,>0.10,No,6183
+Richards 2008,AiP,No,Gender,A,None,Female,Male,OR,0.65,0.51,0.82,,,722
+Sarma 2009,LTC,No,Sex,A,None,Female,Male,OR,0.96,0.68,1.35,,,2033
+Thomeer 2015,LTC,Yes,Gender,A,None,Women,Men,HR,0.94,,,>0.05,No,18952
+Trottier 2000,LTC,No,Sex (reciprocal),A,None,Women,Men,OR,0.85,0.61,1.18,,,15074
+Willink 2016,LTC,No,Gender,A,None,Female,Male,HR,0.67,0.57,0.78,,,10000
+Wu 2015,AiP,Yes,Gender,A,None,Female,Male,OR,1.15,0.95,1.4,,,2424
+Wu 2016,LTC,No,Gender (reciprocal),A,None,Female,Male,HR,1.02,0.8,1.29,,,8172
+Buys 2013,LTC,Yes,Gender,G,High SEP,Female,Male,OR,0.47,,,>0.05,No,993
+Buys 2013,LTC,Yes,Gender,G,Mid SEP,Female,Male,OR,0.61,,,>0.05,No,993
+Buys 2013,LTC,Yes,Gender,G,Low SEP,Female,Male,OR,2.56,,,<0.05,Yes,993
+Himes 2000,LTC,No,Sex (AHEAD-Recode) (reciprocal),B,United States,Female,Male,OR,1.11,0.82,1.49,,,12928
+Himes 2000,LTC,No,Sex (GSOEP) (reciprocal),B,Germany,Female,Male,OR,0.57,0.29,1.12,,,8974
+Akamigbo 2007,LTC,Yes,Sex (reciprocal),C,Black,Women,Men,HR,1.03,,,0.87,No,6242
+Akamigbo 2007,LTC,Yes,Sex (reciprocal),C,White,Women,Men,HR,0.78,,,<0.001,Yes,6242
+Kersting 2001b,LTC,Yes,Gender,C,Black,Female,Male,HR,0.52,0.16,1.75,,,555
+Kersting 2001b,LTC,Yes,Gender,C,Non-Black,Female,Male,HR,1.43,1.18,1.75,,,7541
+Thomeer 2015,LTC,Yes,Gender (interaction model),C,White,Women,Men,HR,0.9,,,<0.05,Yes,18952
+Thomeer 2015,LTC,Yes,Gender (interaction model),C,Non-Hispanic Black,Women * Non-Hispanic black,Men,HR,1.45,,,<0.05,Yes,18952
+Thomeer 2015,LTC,Yes,Gender (interaction model),C,Hispanic,Women * Hispanic,Men,HR,1.06,,,>0.05,No,18952

@@ -1,0 +1,13 @@
+Author,Outcome,Intersectionality,Definition,Subgroup,Strata,Comparison,Reference,Type,Estimate,CI.low,CI.high,Pval,Psig,Ssize
+Cai 2015,LTC,No,Rurality,A,None,Rural,Urban,HR,1.02,,,0.732,No,93508
+Gandhi 2018,LTC,No,Rurality,A,None,Rural,Urban,OR,1.11,1.01,1.22,,,84212
+McCann 2012,LTC,No,Rurality,A,None,Rural area,Urban area,HR,1.32,1.18,1.49,,,51619
+Sabia 2008,AiP,No,Rurality,A,None,Yes,No,HR,0.73,0.22,2.45,,,628
+Wu 2015,AiP,Yes,Rurality,A,None,Town and Fringe,Major conurbation,OR,1.39,0.97,2,,,2424
+Yu 2020,LTC,No,Rurality,A,None,Outer regional/remote,Metropolitain ,HR,1.41,1.15,1.72,,,2659
+Akamigbo 2007,LTC,Yes,Rurality,C,Black,Non-MSA,Metropolitan statistical area,HR,0.87,,,0.52,No,6242
+Akamigbo 2007,LTC,Yes,Rurality,C,White,Non-MSA,Metropolitan statistical area,HR,0.98,,,0.07,No,6242
+Aykan 2003,LTC,Yes,Rurality,E,Women,Yes,No,OR,1.04,0.78,1.39,,,6953
+Aykan 2003,LTC,Yes,Rurality,E,Men,Yes,No,OR,0.7,0.49,1.01,,,6953
+Tomiak 2000,LTC,Yes,Rurality,E,Women,Rural,Urban,HR,1.36,,,0.042,Yes,5153
+Tomiak 2000,LTC,Yes,Rurality,E,Men,Rural,Urban,HR,1.57,,,0.248,No,5153

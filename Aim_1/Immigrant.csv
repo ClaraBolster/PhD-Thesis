@@ -1,0 +1,11 @@
+﻿Author,Outcome,Intersectionality,Definition,Subgroup,Strata,Comparison,Reference,Type,Estimate,CI.low,CI.high,Pval,Psig,Ssize
+Gonzalez 2020,LTC,Yes,Immigrant status,A,None,Foreign-born,US-born,OR,1.05,,,>0.05,No,8220
+Sarma 2009,LTC,No,Immigrant status,A,None,Yes,No,OR,1.56,1.06,2.33,,,2033
+Thomeer 2015,LTC,Yes,Immigrant status,A,None,Foreign-born,US-born,HR,1.27,,,<0.01,Yes,18952
+Hansen 2014,LTC,No,Immigrant status,B,Western origin,Immigrated from Western country & >10 years in Denmark,Ethnic Dane,OR,1.67,0.96,2.86,,,37109
+Hansen 2014,LTC,No,Immigrant status,B,Non-Western origin,Immigrated from Non-Western country & >10 years in Denmark,Ethnic Dane,OR,4.17,2.27,7.69,,,37109
+Thomeer 2015,LTC,Yes,Immigrant status (interaction model),C,White,Foreign-born * White,US-born,HR,1.11,,,>0.05,No,18952
+Thomeer 2015,LTC,Yes,Immigrant status (interaction model),C,Non-Hispanic Black,Foreign-born * Non-Hispanic Black,US-born,HR,1.28,,,>0.05,No,18952
+Thomeer 2015,LTC,Yes,Immigrant status (interaction model),C,Hispanic,Foreign-born * Hispanic,US-born,HR,1.72,,,<0.05,Yes,18952
+Hedinger 2015,LTC,Yes,Immigrant status,E,Men,Foreigner,Swiss,RR,1.3,1.18,1.45,,,35739
+Hedinger 2015,LTC,Yes,Immigrant status,E,Women,Foreigner,Swiss,RR,1.2,1.12,1.32,,,35739
