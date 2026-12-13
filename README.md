@@ -8,9 +8,9 @@ This repository contains the R code for all three aims of my PhD thesis, which e
 
 **Aim 1**: [Social inequities in aging in place in OECD settings](https://doi.org/10.1093/ageing/afae166): a systematic mixed studies review (data visualization for Figure 2; figures generated from extracted study data)
 
-**Aim 2**: Social disparities in ambulatory care sensitive condition-related emergency department visits and hospitalizations among older adults in Quebec (negative binomial hurdle models)
+**Aim 2**: Ambulatory care sensitive emergency department visits and hospitalizations among older adults in Quebec, Canada: a retrospective cohort study of social differences in occurrence and recurrence (negative binomial hurdle models)
 
-**Aim 3**: Social disparities in the age at admission to long-term care among older adults in Quebec (cause-specific Cox Proportional Hazards and Fine-Gray competing risk models)
+**Aim 3**: Chapter 5	Admission to long-term care among older adults in Quebec: social differences in the rate and cumulative incidence accounting for the competing risk of death (cause-specific Cox Proportional Hazards and Fine-Gray competing risk models)
 
 ## Data Availability
 
