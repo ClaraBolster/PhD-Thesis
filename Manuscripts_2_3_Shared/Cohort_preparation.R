@@ -497,6 +497,47 @@ sum(is.na(data$cchs_wave))
 #### Complete case exclusion ####
 # Respondents with missing data on any exposure or covariate are excluded.
 # Immigrant status is retained in this filter although it is used in sensitivity analyses only, so that the main and sensitivity analyses are estimated on the same sample.
+# Before the exclusion, the number of eligible respondents, the number excluded, and the number missing each variable are saved (complete_case_exclusion.rds)
+# for the descriptive statistics scripts, overall (all cycles) and for the 2007–2014 cycles that form the primary sample.
+
+cc_vars     <- c("education", "visible_minority", "srh", "marital_status", "living_arrangements", "immigrant")
+cycles_0714 <- c("2007-2008", "2009-2010", "2011-2012", "2013-2014")
+
+# Raw CCHS survey weights (WTS_S_ajust) for the 2007–2014 cycles, joined here so that the weighted share of excluded respondents can be reported.
+# Only weighted percentages are derived from these raw weights (any rescaling constant cancels). The pooled and rescaled weights used in the analyses
+# are derived in Section 13 on the analytic sample. Respondents from the 2015–2016 cycle have no compatible weight.
+raw_weights <- bind_rows(
+  weights0708 %>% mutate(CYCLE_ENQUETE_ESCC = "2007-2008"),
+  weights0910 %>% mutate(CYCLE_ENQUETE_ESCC = "2009-2010"),
+  weights1112 %>% mutate(CYCLE_ENQUETE_ESCC = "2011-2012"),
+  weights1314 %>% mutate(CYCLE_ENQUETE_ESCC = "2013-2014")) %>%
+  select(noindiv_srap, CYCLE_ENQUETE_ESCC, WTS_raw = WTS_S_ajust)
+
+cc_data <- data %>%
+  select(NOINDIV_SRAP, CYCLE_ENQUETE_ESCC, cchs_wave, all_of(cc_vars)) %>%
+  left_join(raw_weights, by = c("NOINDIV_SRAP" = "noindiv_srap", "CYCLE_ENQUETE_ESCC" = "CYCLE_ENQUETE_ESCC"))
+
+nrow(cc_data) == nrow(data)                                      # Should be TRUE (the join did not duplicate rows)
+sum(is.na(cc_data$WTS_raw[cc_data$cchs_wave %in% cycles_0714]))  # Should be 0 (every 2007–2014 respondent has a weight)
+
+# One row per sample: eligible N, excluded N, retained N, N missing each variable, and (2007–2014 only) the weighted percentages
+cc_summary <- function(d, label, weighted) {
+  complete <- complete.cases(d[, cc_vars])
+  out <- data.frame(Sample = label, N_eligible = nrow(d), N_excluded = sum(!complete), N_retained = sum(complete))
+  for (v in cc_vars) out[[paste0("missing_", v)]] <- sum(is.na(d[[v]]))
+  out$W_pct_excluded <- if (weighted) 100 * sum(d$WTS_raw[!complete]) / sum(d$WTS_raw) else NA_real_
+  for (v in cc_vars) out[[paste0("W_pct_missing_", v)]] <- if (weighted) 100 * sum(d$WTS_raw[is.na(d[[v]])]) / sum(d$WTS_raw) else NA_real_
+  out
+}
+
+complete_case_exclusion <- bind_rows(
+  cc_summary(cc_data,                                           "CCHS 2007-2016 (all cycles)",     weighted = FALSE),
+  cc_summary(cc_data[cc_data$cchs_wave %in% cycles_0714, ],     "CCHS 2007-2014 (primary sample)", weighted = TRUE))
+
+complete_case_exclusion
+saveRDS(complete_case_exclusion, file.path(OUTPUT_DIR, "complete_case_exclusion.rds"))
+rm(raw_weights, cc_data)
+
 data <- data %>% filter(!is.na(education), !is.na(visible_minority), !is.na(srh), !is.na(marital_status), !is.na(living_arrangements), !is.na(immigrant))
 
 
@@ -541,7 +582,7 @@ med65 <- med65 %>%
     pneu_9     = if_else(substr(SMOD_COD_DIAGN_PRIMR, 1, 3) %in% c("480", "481", "482", "483", "485", "486") |
                            substr(SMOD_COD_DIAGN_PRIMR, 1, 4) %in% c("5070"), 1L, 0L),
     uti_9      = if_else(substr(SMOD_COD_DIAGN_PRIMR, 1, 3) %in% c("601") |
-                           substr(SMOD_COD_DIAGN_PRIMR, 1, 4) %in% c("5901", "5908", "5909", "5950", "5951", "5952", "5954", "5958", "5959", "5970", "5980"), 1L, 0L),
+                           substr(SMOD_COD_DIAGN_PRIMR, 1, 4) %in% c("5901", "5908", "5909", "5950", "5951", "5952", "5954", "5958", "5959", "5970", "5990"), 1L, 0L),
     fec_9      = if_else(substr(SMOD_COD_DIAGN_PRIMR, 1, 4) %in% c("5603", "5640"), 1L, 0L),
     skin_9     = if_else(substr(SMOD_COD_DIAGN_PRIMR, 1, 4) %in% c("7070", "7071", "7078", "7079"), 1L, 0L),
     weight_9   = if_else(substr(SMOD_COD_DIAGN_PRIMR, 1, 4) %in% c("7832", "7833"), 1L, 0L),
@@ -826,3 +867,4 @@ saveRDS(cohort_0716,   file.path(OUTPUT_DIR, "cohort_0716.rds"))
 # Event-level ACSC data (for condition-level breakdowns in descriptive statistics)
 saveRDS(hosp65, file.path(OUTPUT_DIR, "hosp65_events.rds"))
 saveRDS(med65,  file.path(OUTPUT_DIR, "med65_events.rds"))
+
